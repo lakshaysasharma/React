@@ -4,5 +4,5 @@ import Navbar from './components/Navbar.jsx'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
-    <Navbar />
+    <App />
 )
